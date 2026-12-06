@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assistant ShopExemple</title>
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Assistant service client</h1>
+        <span id="status" class="status">…</span>
+        <button id="reset" type="button">Nouvelle conversation</button>
+      </header>
+      <section id="messages" class="messages" aria-live="polite"></section>
+      <form id="form" class="composer">
+        <input id="input" autocomplete="off" placeholder="Ex. : Où en est ma commande CMD-10001 ?" />
+        <button type="submit">Envoyer</button>
+      </form>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

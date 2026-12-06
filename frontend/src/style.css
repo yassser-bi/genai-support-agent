@@ -1,0 +1,23 @@
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #1c1f24;
+  background: #f4f5f7;
+}
+body { margin: 0; }
+.app { max-width: 760px; margin: 0 auto; height: 100vh; display: flex; flex-direction: column; }
+header { display: flex; align-items: center; gap: 12px; padding: 16px; border-bottom: 1px solid #dde0e5; }
+header h1 { font-size: 1.1rem; margin: 0; flex: 1; }
+.status { font-size: 0.8rem; color: #5b6370; }
+button { border: 0; border-radius: 8px; padding: 8px 14px; background: #2457c5; color: #fff; cursor: pointer; }
+#reset { background: transparent; color: #2457c5; border: 1px solid #2457c5; }
+.messages { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.msg { max-width: 80%; padding: 10px 14px; border-radius: 12px; line-height: 1.45; }
+.msg p { margin: 0; white-space: pre-wrap; }
+.msg.user { align-self: flex-end; background: #2457c5; color: #fff; }
+.msg.assistant { align-self: flex-start; background: #fff; border: 1px solid #dde0e5; }
+.msg.blocked { border-color: #c0392b; background: #fdf1f0; }
+details { margin-top: 8px; font-size: 0.8rem; color: #5b6370; }
+pre { white-space: pre-wrap; margin: 6px 0 0; padding: 6px 8px; border-radius: 6px; background: #f4f5f7; }
+pre.guard { background: #fff6e5; }
+.composer { display: flex; gap: 8px; padding: 16px; border-top: 1px solid #dde0e5; }
+.composer input { flex: 1; padding: 10px 12px; border-radius: 8px; border: 1px solid #c8ccd3; font-size: 1rem; }

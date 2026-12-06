@@ -1,0 +1,6 @@
+{
+  "CMD-10001": {"status": "expédiée", "carrier": "Amana", "eta": "2026-12-09", "details": "Colis en transit vers Rabat."},
+  "CMD-10002": {"status": "en préparation", "carrier": null, "eta": "2026-12-12", "details": "Commande en cours de préparation dans l'entrepôt."},
+  "CMD-10003": {"status": "livrée", "carrier": "Amana", "eta": "2026-12-01", "details": "Livrée le 1er décembre, signée par le client."},
+  "CMD-10004": {"status": "annulée", "carrier": null, "eta": null, "details": "Annulée à la demande du client, remboursement effectué."}
+}

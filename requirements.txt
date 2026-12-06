@@ -1,0 +1,12 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.8
+pydantic-settings>=2.4
+llama-index-core>=0.12
+
+# Fournisseurs LLM (installer ceux que tu utilises)
+openai>=1.50        # OpenAI, Azure OpenAI, Mistral, Ollama (API compatible OpenAI)
+anthropic>=0.40     # Claude
+boto3>=1.35         # AWS Bedrock
+# llama-index-embeddings-openai        # embeddings OpenAI
+# llama-index-embeddings-huggingface   # embeddings open source

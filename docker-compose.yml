@@ -1,0 +1,15 @@
+services:
+  api:
+    build: .
+    env_file: .env
+    environment:
+      CORS_ORIGINS: '["http://localhost:8080"]'
+    ports: ["8000:8000"]
+
+  ui:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: http://localhost:8000
+    ports: ["8080:80"]
+    depends_on: [api]
